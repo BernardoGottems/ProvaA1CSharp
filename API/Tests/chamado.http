@@ -1,5 +1,22 @@
+@baseUrl = http://localhost:5000
+
+@chamadoId = 5
+###
+GET {{baseUrl}}
+
 ### Listar todos os chamados
-GET http://localhost:5000/api/chamado/listar
+GET {{baseUrl}}/api/chamado/listar
+
+
+
+###
+GET {{baseUrl}}/api/chamado/naoresolvidos
+
+###
+PUT {{baseUrl}}/api/chamado/alterar/{{chamadoId}}
+
+
+
 
 ### Cadastrar um novo chamado
 POST http://localhost:5000/api/chamado/cadastrar
@@ -8,3 +25,4 @@ Content-Type: application/json
 {
     "descricao": "Trocar memórias"
 }
+
